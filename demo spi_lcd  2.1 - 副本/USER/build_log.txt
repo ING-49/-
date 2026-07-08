@@ -1,0 +1,13 @@
+*** Using Compiler 'V5.06 update 5 (build 528)', folder: 'D:\keil5 mdk\keil\ARM\ARMCC\Bin'
+Build target 'LED'
+compiling main.c...
+main.c(377): error:  #8: missing closing quote
+  							lcd_send_string_dma("t8.txt", "输液�?");
+main.c(378): error:  #18: expected a ")"
+  					}
+main.c(378): error:  #65: expected a ";"
+  					}
+main.c: 0 warnings, 3 errors
+"..\OBJ\LED.axf" - 3 Error(s), 0 Warning(s).
+Target not created.
+Build Time Elapsed:  00:00:03
